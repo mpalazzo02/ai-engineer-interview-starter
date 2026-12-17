@@ -4,6 +4,8 @@ Candidate brief — mid-to-senior level
 
 The session has a 20-minute practical and 40 minutes of system design for an AI-assisted marketing-page application. No Figma or framework knowledge is required.
 
+For the system design discussion, see the [example marketing brief](EXAMPLE_BRIEF.md) for a concrete illustration of the input.
+
 ## Part 1: choose and build a small feature
 
 **Time: 20 minutes. Use your own coding setup.** Your usual editor, AI assistants, coding agents, documentation, and other development tools are welcome. Share your working screen and explain the important decisions.

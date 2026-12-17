@@ -4,6 +4,8 @@ A small Next.js and TypeScript application for creating marketing-page copy, bui
 
 Read the [candidate brief](CANDIDATE_BRIEF.md) for the 20-minute practical and 40-minute system design exercise.
 
+See the [example marketing brief](EXAMPLE_BRIEF.md) for an illustration of the system design input.
+
 ## Run locally
 
 Requires Node.js 20.9+ and pnpm. No API keys or external AI services are required.
