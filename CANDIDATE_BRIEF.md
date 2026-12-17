@@ -20,7 +20,7 @@ The backlog contains ideas, without effort estimates or implementation guidance.
 - 12 minutes to implement a small useful version.
 - 5 minutes to demonstrate, verify, and discuss the result.
 
-The starter has a Python backend, a browser editor in plain JavaScript, and a simulated AI response. No packages or API keys are needed. Complete setup before the clock starts; agree an alternative stack beforehand if needed.
+The starter uses Next.js, TypeScript, shadcn/ui, and a simulated AI response. Install dependencies before the interview; no API keys are needed. Complete setup before the clock starts; agree an alternative stack beforehand if needed.
 
 ## Part 2: design the marketing-page application
 
