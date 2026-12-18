@@ -63,7 +63,7 @@ export function PageEditor({ initialPage }: { initialPage: MarketingPage }) {
     <div className="studio">
       <header className="studio-header">
         <Link href="/" className="studio-brand" aria-label="Page studio home"><span className="brand-mark"><Layers2 size={19} /></span>page<span className="brand-light">studio</span><span className="brand-divider" /><span className="workspace-name">Campaign workspace</span></Link>
-        <div className="header-actions"><Badge variant="outline" className="demo-badge"><span className="status-dot" />Demo workspace</Badge><a href="https://github.com/mpalazzo02/ai-engineer-interview-starter/blob/codex/interview-starter/BACKLOG.md" target="_blank" rel="noreferrer" className="backlog-link">Feature backlog <ArrowUpRight size={14} /></a><span className="avatar" aria-label="Marketer">M</span></div>
+        <div className="header-actions"><Badge variant="outline" className="demo-badge"><span className="status-dot" />Demo workspace</Badge><a href="https://github.com/mpalazzo02/ai-engineer-interview-starter/blob/main/BACKLOG.md" target="_blank" rel="noreferrer" className="backlog-link">Feature backlog <ArrowUpRight size={14} /></a><span className="avatar" aria-label="Marketer">M</span></div>
       </header>
       <main className="studio-main">
         <div className="breadcrumbs"><span>Campaigns</span><ChevronRight size={12}/><span>Product launch</span><ChevronRight size={12}/><span className="breadcrumb-current">Aura One</span></div>
